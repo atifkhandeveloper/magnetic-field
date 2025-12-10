@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/md_bg"
+    android:padding="16dp">
+
+    <!-- Scrollable Privacy Text -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvPrivacy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/md_text"
+            android:textSize="14sp"
+            android:text="This app uses your device's magnetometer and accelerometer to measure magnetic fields. No personal data leaves your device. Sensor readings may be stored locally if you use export features. The app does not collect, transmit, or sell personal information. Your privacy is important to us. By using this app, you agree to the collection of only local sensor data used for display and analysis. No third-party analytics or ads track your usage." />
+    </ScrollView>
+
+    <!-- Agree Button -->
+    <Button
+        android:id="@+id/btnAgree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agree"
+        android:backgroundTint="@color/md_primary"
+        android:textColor="@color/md_on_primary" />
+
+</LinearLayout>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Magnet Field Visualizer</string>
+    <string name="splash_title">Magnet Field Visualizer</string>
+    <string name="start">Get started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="settings">Settings</string>
+</resources>
